@@ -80,6 +80,8 @@ These are resources (libraries, packages, papers, etc.) which provide a specific
 
 * [cell2location](https://github.com/BayraktarLab/cell2location/) : Comprehensive mapping of tissue cell architecture via integrated single cell and spatial transcriptomics ([Kleshchevnikov et al 2022](https://www.nature.com/articles/s41587-021-01139-4)).
 
+* [FlashDeconv](https://github.com/cafferychen777/flashdeconv) : High-performance spatial transcriptomics deconvolution using structure-preserving randomized sketching. Achieves linear O(N) scaling and processes 1M spots in ~3 minutes ([Yang et al 2025](https://doi.org/10.64898/2025.12.22.696108)); tags: python; spatial; transcriptomics; spot; spot_deconvolution; visium_hd; performance
+
 * [BayesSpace](http://www.bioconductor.org/packages/release/bioc/html/BayesSpace.html) : Clustering and Resolution Enhancement of Spatial Transcriptomes ([Zhao et al 2021](https://www.nature.com/articles/s41587-021-00935-2)).
 
 * [ImmuCC](https://github.com/wuaipinglab/ImmuCC) : Cell-Centric View of Tissue Transcriptome Measuring Cellular Compositions of Immune Microenvironment From Mouse RNA-Seq Data ([Chen et al 2017](https://www.nature.com/articles/srep40508); tags: immune cells; blood cells; mouse; rna-seq).
